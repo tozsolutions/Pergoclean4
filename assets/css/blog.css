@@ -1,0 +1,99 @@
+/* ===================================
+   PergoClean - Blog Styles
+   =================================== */
+
+/* Blog Hero */
+.blog-hero {
+    position: relative;
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding-top: 80px;
+}
+
+.blog-hero .absolute img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Blog Content */
+.blog-content {
+    background-color: var(--white);
+}
+
+/* Prose Styles */
+.prose {
+    max-width: 65ch;
+}
+
+.prose p {
+    margin-bottom: 1.5rem;
+}
+
+.prose-lg {
+    font-size: 1.125rem;
+    line-height: 1.75;
+}
+
+/* Section Styles */
+section h2 {
+    margin-top: 2rem;
+}
+
+/* List Styles */
+ul {
+    list-style: none;
+}
+
+ul li {
+    position: relative;
+}
+
+/* Image Placeholder */
+.bg-gray-200 {
+    background-color: var(--gray-200);
+}
+
+.h-48 {
+    height: 12rem;
+}
+
+.overflow-hidden {
+    overflow: hidden;
+}
+
+/* Related Posts */
+.related-posts {
+    background-color: var(--gray-50);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .blog-hero {
+        min-height: 50vh;
+    }
+    
+    .text-4xl {
+        font-size: 2rem;
+    }
+    
+    .text-5xl {
+        font-size: 2.25rem;
+    }
+    
+    .text-6xl {
+        font-size: 2.5rem;
+    }
+    
+    .grid-cols-2 {
+        grid-template-columns: repeat(1, minmax(0, 1fr));
+    }
+    
+    .md\:grid-cols-4 {
+        grid-template-columns: repeat(1, minmax(0, 1fr));
+    }
+}

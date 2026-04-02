@@ -1,0 +1,17 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://www.pergoclean.com.tr/sitemap.xml
+
+# Crawl-delay
+Crawl-delay: 1
+
+# Allow all public pages
+Allow: /index.html
+Allow: /blog/
+Allow: /assets/
+
+# Disallow admin and private areas
+Disallow: /admin/
+Disallow: /private/
